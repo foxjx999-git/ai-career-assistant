@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  background: #f5f7fb;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  color: #1f2937;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: 36px;
+  color: #111827;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 32px;
+  font-size: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 22px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 160px;
+  padding: 14px;
+  font-size: 16px;
+  line-height: 1.6;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  box-sizing: border-box;
+  resize: vertical;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.result p,
+.record-item p {
+  line-height: 1.6;
+  margin: 8px 0;
+}
+
+.error {
+  color: #dc2626;
+  margin-top: 12px;
+}
+
+.records {
+  margin-top: 24px;
+}
+
+.record-list {
+  margin-top: 16px;
+}
+
+.record-item {
+  border-top: 1px solid #e5e7eb;
+  padding: 16px 0;
+}
+
+.record-item:first-child {
+  border-top: none;
+}
+
+strong {
+  color: #111827;
+}
+
+.empty-text {
+  color: #6b7280;
+  margin-top: 16px;
+}
+
+.secondary-button {
+  margin-top: 8px;
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.secondary-button:hover {
+  background: #d1d5db;
+}
+
+.record-detail {
+  margin-top: 8px;
+}
+
+.record-detail p {
+  line-height: 1.6;
+  margin: 8px 0;
+}
+
+.danger-button {
+  margin-left: 8px;
+  background: #dc2626;
+}
+
+.danger-button:hover {
+  background: #b91c1c;
+}
+
+.summary {
+  margin-top: 24px;
+}
+
+.summary-result {
+  margin-top: 16px;
+}
+
+.summary-result p {
+  line-height: 1.7;
+  margin: 10px 0;
+}
